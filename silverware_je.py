@@ -143,7 +143,7 @@ PROFILES = {
         },
         "tenders": {
             "CASH":    (A_CASH,     "Cash"),
-            "MC":      (A_CARDS,    "MC"),
+            "MC":      (A_CARDS,    "Mastercard"),
             "VISA":    (A_CARDS,    "Visa"),
             "DEBIT":   (A_CARDS,    "Debit"),
             "RMPOST":  (A_CARDS,    "RMPOST"),  # confirmed 2026-09-17: same as Pinewoods
@@ -173,7 +173,7 @@ PROFILES = {
         },
         "tenders": {
             "CASH":    (A_CASH,     "Cash"),
-            "MC":      (A_CARDS,    "MC"),
+            "MC":      (A_CARDS,    "Mastercard"),
             "VISA":    (A_CARDS,    "Visa"),
             "DEBIT":   (A_CARDS,    "Debit"),
             "RC":      (A_ROOMCHG,  "RC"),
