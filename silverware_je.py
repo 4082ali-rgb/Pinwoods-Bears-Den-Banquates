@@ -161,6 +161,8 @@ PROFILES = {
         "name": "Banquets",
         "cost_center": "Banquets",
         "default_class": C_BQ_FOOD,
+        # 2039 liquor tax belongs with liquor sales, not food
+        "tax_class": {"ALCOHOL": C_BQ_LIQUOR},
         "sales_basis": "net",
         "sales": {
             "01 - FOOD":     (A_FOOD,     "Food",      None),
@@ -553,7 +555,8 @@ def build_lines(d: dict, profile: dict, journal_no: str) -> list[dict]:
 
     for key in ("GST", "PST", "ALCOHOL"):
         if d["taxes"].get(key):
-            raw.append((TAX_MAP[key], 0, d["taxes"][key], generic(TAX_PREFIX[key]), None))
+            raw.append((TAX_MAP[key], 0, d["taxes"][key], generic(TAX_PREFIX[key]),
+                        profile.get("tax_class", {}).get(key)))
 
     tips_idx = None
     if d["tips_total"]:
@@ -637,7 +640,8 @@ def segment_rows(d: dict, profile: dict, journal_no: str) -> list[dict]:
     row("Sales Total", "ALL SEGMENTS", "", "", g, d["sales_discount"], n)
     for key in ("GST", "PST", "ALCOHOL"):
         if d["taxes"].get(key):
-            row("Tax", key, TAX_MAP[key], None, d["taxes"][key], 0, d["taxes"][key])
+            row("Tax", key, TAX_MAP[key], profile.get("tax_class", {}).get(key),
+                d["taxes"][key], 0, d["taxes"][key])
     if d["tips_total"]:
         row("Tips", "Non-Cash Tips + Auto Gratuity", A_TIPS, None, d["tips_total"], 0, d["tips_total"])
     for key, amt in d["tenders"].items():
