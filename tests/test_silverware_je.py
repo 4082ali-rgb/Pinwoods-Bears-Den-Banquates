@@ -57,9 +57,9 @@ def test_banquets_classes_and_prefixes(tmp_path):
     run("Banquets_2026-08-15.txt", "JJ3431", tmp_path)
     rows = read(tmp_path / "Banquets_JE_Aug15_2026.csv")
     by = {r["*AccountName"]: r for r in rows}
-    for a in (sw.A_LIQUOR, sw.A_WINE, sw.A_BEER):
+    for a in (sw.A_LIQUOR, sw.A_WINE, sw.A_BEER, sw.A_PST_LIQ):
         assert by[a]["Class"] == sw.C_BQ_LIQUOR
-    for a in (sw.A_PST_LIQ, sw.A_TIPS, sw.A_ROOMCHG, sw.A_BANQUETS, sw.A_GST):
+    for a in (sw.A_TIPS, sw.A_ROOMCHG, sw.A_BANQUETS, sw.A_GST):
         assert by[a]["Class"] == sw.C_BQ_FOOD
     assert by[sw.A_ROOMCHG]["Description"] == "RC - Banquets Daily Revenue 15 August 2026"
     assert by[sw.A_ROOMCHG]["*JournalDate"] == "15-08-2026"

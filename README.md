@@ -160,9 +160,9 @@ Filter `Type = Sales` to see where revenue comes from.
 
 | | Pinewoods | Bears Den | Banquets |
 |---|---|---|---|
-| Class | `0020-PINEWOODS` on every line (11-BANQUETS included) | `0092-BEARS DEN` on every line (11-BANQUETS included) | `0101 - BANQUET- FOOD`; Liquor/Wine/Beer sales -> `0102 - BANQUET LIQUOR` (tax lines stay on 0101) |
+| Class | `0020-PINEWOODS` on every line (11-BANQUETS included) | `0092-BEARS DEN` on every line (11-BANQUETS included) | `0101 - BANQUET- FOOD`; Liquor/Wine/Beer sales and the 2039 liquor tax -> `0102 - BANQUET LIQUOR`; GST stays on `0101` |
 | Sales basis | Net Amount (discounts informational, flagged) | Net Amount (discounts informational) | Net Amount |
-| RC tender | `3051 ROOM CHARGE R/C` | `1007 ...` and flagged (no confirmed account yet) | `3051 ROOM CHARGE R/C` |
+| RC tender | `3051 ROOM CHARGE R/C` | `3051 ROOM CHARGE R/C` | `3051 ROOM CHARGE R/C` |
 | Memo | `Pinewoods Daily Revenue August 31 2026` | `Bears Den Daily Revenue August 28 2026` | `Banquets Daily Revenue 15 August 2026` |
 | Description prefix | Mapped lines only (Mastercard-, Visa-, Debit-, Modifers-) | Only when an account repeats that day (Modifiers-/Pool Table-, MC-/Visa-/Debit-) | Every line (`RC - `, `Liquor - `, `GST - ` ...) |
 | Tips | Non-Cash Tips + Auto Gratuity in ONE `6044` line, side derived from the balance | same | same |
