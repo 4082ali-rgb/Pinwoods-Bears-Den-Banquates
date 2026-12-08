@@ -148,13 +148,12 @@ PROFILES = {
             "DEBIT":   (A_CARDS,    "Debit"),
             "RMPOST":  (A_CARDS,    "RMPOST"),  # confirmed 2026-09-17: same as Pinewoods
             "CORP GC": (A_GIFTCARD, "Corp GC"),
-            "RC":      (A_CARDS,    "RC"),     # spec: no confirmed dedicated account - flagged
+            "RC":      (A_ROOMCHG,  "RC"),
         },
         "desc_prefix": "duplicates",
         "desc_sep": "-",
         "memo_date": "%B {d} %Y",            # August 28 2026
         "filename": "{jn}_BearsDen_{mon}{dd}.csv",
-        "flag_tenders": {"RC": "RC tender posted to 1007 - no confirmed dedicated account yet; confirm."},
     },
 
     "banquets": {
