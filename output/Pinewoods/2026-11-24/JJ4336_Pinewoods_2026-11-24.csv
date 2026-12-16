@@ -1,0 +1,16 @@
+*JournalNo,*JournalDate,Memo,*AccountName,Debits,Credits,Description,Name,Location,Class
+JJ4336,24-11-2026,Pinewoods Daily Revenue November 24 2026,3002 Revenue - Food,,565.70,Pinewoods Daily Revenue November 24 2026,,,0020-PINEWOODS
+JJ4336,24-11-2026,Pinewoods Daily Revenue November 24 2026,3004 Revenue - Wine,,12.50,Pinewoods Daily Revenue November 24 2026,,,0020-PINEWOODS
+JJ4336,24-11-2026,Pinewoods Daily Revenue November 24 2026,3005 Revenue - Beer,,71.50,Pinewoods Daily Revenue November 24 2026,,,0020-PINEWOODS
+JJ4336,24-11-2026,Pinewoods Daily Revenue November 24 2026,3006 Revenue - Non-Alcoholic,,22.15,Pinewoods Daily Revenue November 24 2026,,,0020-PINEWOODS
+JJ4336,24-11-2026,Pinewoods Daily Revenue November 24 2026,3001 Revenue,,20.00,Modifers- Pinewoods Daily Revenue November 24 2026,,,0020-PINEWOODS
+JJ4336,24-11-2026,Pinewoods Daily Revenue November 24 2026,2029 GST Charged on Sales,,34.34,Pinewoods Daily Revenue November 24 2026,,,0020-PINEWOODS
+JJ4336,24-11-2026,Pinewoods Daily Revenue November 24 2026,2035 PST 7% Charged on Sales,,0.42,Pinewoods Daily Revenue November 24 2026,,,0020-PINEWOODS
+JJ4336,24-11-2026,Pinewoods Daily Revenue November 24 2026,2039 PST 10% Liquor Charged on Sales,,8.40,Pinewoods Daily Revenue November 24 2026,,,0020-PINEWOODS
+JJ4336,24-11-2026,Pinewoods Daily Revenue November 24 2026,6044 Tips & Gratuities,,106.23,Pinewoods Daily Revenue November 24 2026,,,0020-PINEWOODS
+JJ4336,24-11-2026,Pinewoods Daily Revenue November 24 2026,1002 Petty Cash in safe,63.48,,Pinewoods Daily Revenue November 24 2026,,,0020-PINEWOODS
+JJ4336,24-11-2026,Pinewoods Daily Revenue November 24 2026,1007 Visa / Mstrcrd / Debit Receivable,139.61,,Mastercard- Pinewoods Daily Revenue November 24 2026,,,0020-PINEWOODS
+JJ4336,24-11-2026,Pinewoods Daily Revenue November 24 2026,1007 Visa / Mstrcrd / Debit Receivable,392.86,,Visa- Pinewoods Daily Revenue November 24 2026,,,0020-PINEWOODS
+JJ4336,24-11-2026,Pinewoods Daily Revenue November 24 2026,1007 Visa / Mstrcrd / Debit Receivable,120.49,,Debit- Pinewoods Daily Revenue November 24 2026,,,0020-PINEWOODS
+JJ4336,24-11-2026,Pinewoods Daily Revenue November 24 2026,3051 ROOM CHARGE R/C,45.84,,Pinewoods Daily Revenue November 24 2026,,,0020-PINEWOODS
+JJ4336,24-11-2026,Pinewoods Daily Revenue November 24 2026,3023 Revenue - Gift Cards,78.96,,Corp GC- Pinewoods Daily Revenue November 24 2026,,,0020-PINEWOODS

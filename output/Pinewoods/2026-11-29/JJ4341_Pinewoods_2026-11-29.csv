@@ -1,0 +1,11 @@
+*JournalNo,*JournalDate,Memo,*AccountName,Debits,Credits,Description,Name,Location,Class
+JJ4341,29-11-2026,Pinewoods Daily Revenue November 29 2026,3002 Revenue - Food,,1106.00,Pinewoods Daily Revenue November 29 2026,,,0020-PINEWOODS
+JJ4341,29-11-2026,Pinewoods Daily Revenue November 29 2026,3006 Revenue - Non-Alcoholic,,119.40,Pinewoods Daily Revenue November 29 2026,,,0020-PINEWOODS
+JJ4341,29-11-2026,Pinewoods Daily Revenue November 29 2026,3001 Revenue,,15.00,Modifers- Pinewoods Daily Revenue November 29 2026,,,0020-PINEWOODS
+JJ4341,29-11-2026,Pinewoods Daily Revenue November 29 2026,2029 GST Charged on Sales,,62.06,Pinewoods Daily Revenue November 29 2026,,,0020-PINEWOODS
+JJ4341,29-11-2026,Pinewoods Daily Revenue November 29 2026,2035 PST 7% Charged on Sales,,1.12,Pinewoods Daily Revenue November 29 2026,,,0020-PINEWOODS
+JJ4341,29-11-2026,Pinewoods Daily Revenue November 29 2026,6044 Tips & Gratuities,,190.35,Pinewoods Daily Revenue November 29 2026,,,0020-PINEWOODS
+JJ4341,29-11-2026,Pinewoods Daily Revenue November 29 2026,1002 Petty Cash in safe,92.93,,Pinewoods Daily Revenue November 29 2026,,,0020-PINEWOODS
+JJ4341,29-11-2026,Pinewoods Daily Revenue November 29 2026,1007 Visa / Mstrcrd / Debit Receivable,335.93,,Mastercard- Pinewoods Daily Revenue November 29 2026,,,0020-PINEWOODS
+JJ4341,29-11-2026,Pinewoods Daily Revenue November 29 2026,1007 Visa / Mstrcrd / Debit Receivable,498.50,,Visa- Pinewoods Daily Revenue November 29 2026,,,0020-PINEWOODS
+JJ4341,29-11-2026,Pinewoods Daily Revenue November 29 2026,1007 Visa / Mstrcrd / Debit Receivable,566.57,,Debit- Pinewoods Daily Revenue November 29 2026,,,0020-PINEWOODS

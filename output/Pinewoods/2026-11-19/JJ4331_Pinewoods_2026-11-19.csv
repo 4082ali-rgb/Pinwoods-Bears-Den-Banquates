@@ -1,0 +1,14 @@
+*JournalNo,*JournalDate,Memo,*AccountName,Debits,Credits,Description,Name,Location,Class
+JJ4331,19-11-2026,Pinewoods Daily Revenue November 19 2026,3002 Revenue - Food,,680.50,Pinewoods Daily Revenue November 19 2026,,,0020-PINEWOODS
+JJ4331,19-11-2026,Pinewoods Daily Revenue November 19 2026,3005 Revenue - Beer,,99.00,Pinewoods Daily Revenue November 19 2026,,,0020-PINEWOODS
+JJ4331,19-11-2026,Pinewoods Daily Revenue November 19 2026,3006 Revenue - Non-Alcoholic,,65.20,Pinewoods Daily Revenue November 19 2026,,,0020-PINEWOODS
+JJ4331,19-11-2026,Pinewoods Daily Revenue November 19 2026,3001 Revenue,,19.00,Modifers- Pinewoods Daily Revenue November 19 2026,,,0020-PINEWOODS
+JJ4331,19-11-2026,Pinewoods Daily Revenue November 19 2026,2029 GST Charged on Sales,,43.12,Pinewoods Daily Revenue November 19 2026,,,0020-PINEWOODS
+JJ4331,19-11-2026,Pinewoods Daily Revenue November 19 2026,2035 PST 7% Charged on Sales,,1.54,Pinewoods Daily Revenue November 19 2026,,,0020-PINEWOODS
+JJ4331,19-11-2026,Pinewoods Daily Revenue November 19 2026,2039 PST 10% Liquor Charged on Sales,,9.90,Pinewoods Daily Revenue November 19 2026,,,0020-PINEWOODS
+JJ4331,19-11-2026,Pinewoods Daily Revenue November 19 2026,6044 Tips & Gratuities,,153.50,Pinewoods Daily Revenue November 19 2026,,,0020-PINEWOODS
+JJ4331,19-11-2026,Pinewoods Daily Revenue November 19 2026,1007 Visa / Mstrcrd / Debit Receivable,185.57,,Mastercard- Pinewoods Daily Revenue November 19 2026,,,0020-PINEWOODS
+JJ4331,19-11-2026,Pinewoods Daily Revenue November 19 2026,1007 Visa / Mstrcrd / Debit Receivable,497.01,,Visa- Pinewoods Daily Revenue November 19 2026,,,0020-PINEWOODS
+JJ4331,19-11-2026,Pinewoods Daily Revenue November 19 2026,1007 Visa / Mstrcrd / Debit Receivable,347.17,,Debit- Pinewoods Daily Revenue November 19 2026,,,0020-PINEWOODS
+JJ4331,19-11-2026,Pinewoods Daily Revenue November 19 2026,3051 ROOM CHARGE R/C,7.88,,Pinewoods Daily Revenue November 19 2026,,,0020-PINEWOODS
+JJ4331,19-11-2026,Pinewoods Daily Revenue November 19 2026,3023 Revenue - Gift Cards,34.13,,Corp GC- Pinewoods Daily Revenue November 19 2026,,,0020-PINEWOODS

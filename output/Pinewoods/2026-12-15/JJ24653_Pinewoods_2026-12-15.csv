@@ -1,0 +1,14 @@
+*JournalNo,*JournalDate,Memo,*AccountName,Debits,Credits,Description,Name,Location,Class
+JJ24653,15-12-2026,Pinewoods Daily Revenue December 15 2026,3002 Revenue - Food,,507.50,Pinewoods Daily Revenue December 15 2026,,,0020-PINEWOODS
+JJ24653,15-12-2026,Pinewoods Daily Revenue December 15 2026,3005 Revenue - Beer,,40.00,Pinewoods Daily Revenue December 15 2026,,,0020-PINEWOODS
+JJ24653,15-12-2026,Pinewoods Daily Revenue December 15 2026,3006 Revenue - Non-Alcoholic,,16.25,Pinewoods Daily Revenue December 15 2026,,,0020-PINEWOODS
+JJ24653,15-12-2026,Pinewoods Daily Revenue December 15 2026,3001 Revenue,,16.00,Modifers- Pinewoods Daily Revenue December 15 2026,,,0020-PINEWOODS
+JJ24653,15-12-2026,Pinewoods Daily Revenue December 15 2026,2029 GST Charged on Sales,,29.05,Pinewoods Daily Revenue December 15 2026,,,0020-PINEWOODS
+JJ24653,15-12-2026,Pinewoods Daily Revenue December 15 2026,2035 PST 7% Charged on Sales,,0.56,Pinewoods Daily Revenue December 15 2026,,,0020-PINEWOODS
+JJ24653,15-12-2026,Pinewoods Daily Revenue December 15 2026,2039 PST 10% Liquor Charged on Sales,,4.00,Pinewoods Daily Revenue December 15 2026,,,0020-PINEWOODS
+JJ24653,15-12-2026,Pinewoods Daily Revenue December 15 2026,6044 Tips & Gratuities,,108.93,Pinewoods Daily Revenue December 15 2026,,,0020-PINEWOODS
+JJ24653,15-12-2026,Pinewoods Daily Revenue December 15 2026,1002 Petty Cash in safe,73.52,,Pinewoods Daily Revenue December 15 2026,,,0020-PINEWOODS
+JJ24653,15-12-2026,Pinewoods Daily Revenue December 15 2026,1007 Visa / Mstrcrd / Debit Receivable,187.00,,Mastercard- Pinewoods Daily Revenue December 15 2026,,,0020-PINEWOODS
+JJ24653,15-12-2026,Pinewoods Daily Revenue December 15 2026,1007 Visa / Mstrcrd / Debit Receivable,306.13,,Visa- Pinewoods Daily Revenue December 15 2026,,,0020-PINEWOODS
+JJ24653,15-12-2026,Pinewoods Daily Revenue December 15 2026,1007 Visa / Mstrcrd / Debit Receivable,144.37,,Debit- Pinewoods Daily Revenue December 15 2026,,,0020-PINEWOODS
+JJ24653,15-12-2026,Pinewoods Daily Revenue December 15 2026,3023 Revenue - Gift Cards,11.27,,Corp GC- Pinewoods Daily Revenue December 15 2026,,,0020-PINEWOODS

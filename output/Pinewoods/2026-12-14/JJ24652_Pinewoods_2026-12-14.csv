@@ -1,0 +1,15 @@
+*JournalNo,*JournalDate,Memo,*AccountName,Debits,Credits,Description,Name,Location,Class
+JJ24652,14-12-2026,Pinewoods Daily Revenue December 14 2026,3002 Revenue - Food,,991.35,Pinewoods Daily Revenue December 14 2026,,,0020-PINEWOODS
+JJ24652,14-12-2026,Pinewoods Daily Revenue December 14 2026,3003 Revenue - Liquor,,12.00,Pinewoods Daily Revenue December 14 2026,,,0020-PINEWOODS
+JJ24652,14-12-2026,Pinewoods Daily Revenue December 14 2026,3004 Revenue - Wine,,12.50,Pinewoods Daily Revenue December 14 2026,,,0020-PINEWOODS
+JJ24652,14-12-2026,Pinewoods Daily Revenue December 14 2026,3005 Revenue - Beer,,62.00,Pinewoods Daily Revenue December 14 2026,,,0020-PINEWOODS
+JJ24652,14-12-2026,Pinewoods Daily Revenue December 14 2026,3006 Revenue - Non-Alcoholic,,88.77,Pinewoods Daily Revenue December 14 2026,,,0020-PINEWOODS
+JJ24652,14-12-2026,Pinewoods Daily Revenue December 14 2026,3001 Revenue,,18.00,Modifers- Pinewoods Daily Revenue December 14 2026,,,0020-PINEWOODS
+JJ24652,14-12-2026,Pinewoods Daily Revenue December 14 2026,2029 GST Charged on Sales,,58.54,Pinewoods Daily Revenue December 14 2026,,,0020-PINEWOODS
+JJ24652,14-12-2026,Pinewoods Daily Revenue December 14 2026,2035 PST 7% Charged on Sales,,2.73,Pinewoods Daily Revenue December 14 2026,,,0020-PINEWOODS
+JJ24652,14-12-2026,Pinewoods Daily Revenue December 14 2026,2039 PST 10% Liquor Charged on Sales,,8.65,Pinewoods Daily Revenue December 14 2026,,,0020-PINEWOODS
+JJ24652,14-12-2026,Pinewoods Daily Revenue December 14 2026,6044 Tips & Gratuities,,231.45,Pinewoods Daily Revenue December 14 2026,,,0020-PINEWOODS
+JJ24652,14-12-2026,Pinewoods Daily Revenue December 14 2026,1002 Petty Cash in safe,50.94,,Pinewoods Daily Revenue December 14 2026,,,0020-PINEWOODS
+JJ24652,14-12-2026,Pinewoods Daily Revenue December 14 2026,1007 Visa / Mstrcrd / Debit Receivable,438.33,,Mastercard- Pinewoods Daily Revenue December 14 2026,,,0020-PINEWOODS
+JJ24652,14-12-2026,Pinewoods Daily Revenue December 14 2026,1007 Visa / Mstrcrd / Debit Receivable,564.50,,Visa- Pinewoods Daily Revenue December 14 2026,,,0020-PINEWOODS
+JJ24652,14-12-2026,Pinewoods Daily Revenue December 14 2026,1007 Visa / Mstrcrd / Debit Receivable,432.22,,Debit- Pinewoods Daily Revenue December 14 2026,,,0020-PINEWOODS
