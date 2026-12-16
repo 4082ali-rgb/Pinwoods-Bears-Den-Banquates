@@ -76,6 +76,26 @@ number for it - fix the report or the mapping and run again.
 If you ever drop PDFs straight into the main folder instead of `inbox`, that still works too
 - it's a fallback, not a requirement.
 
+#### One upload instead of one per day
+
+When RUN.bat builds two or more entries in one go, it also writes a single file with all
+of them in `output/Combined/`, e.g. `Combined_JJ3494-JJ3508.csv`. Import just that file in
+QuickBooks (gear > Import data > Journal entries, date format dd-mm-yyyy). The per-day CSVs
+are still written as before.
+
+#### COMBINE JE.bat
+
+To combine CSVs you already have (from any outlet, Country Store, payroll, anything in the
+QBO journal import layout): drop them into **to_combine** and double-click **COMBINE JE.bat**.
+You get one file in `combined/` (e.g. `Combined_JJ24624-JJ24638.csv`) and the CSVs you
+dropped move into `combined/Combined_JJ24624-JJ24638_sources/`, so `to_combine` is empty
+again. Nothing in any entry changes; only the dates are written uniformly as DD-MM-YYYY.
+
+It stops with `STOP:` and writes nothing if a journal doesn't balance, the same journal
+number is in two files (QuickBooks would merge them), a journal has two dates, or a file
+isn't a journal import file. On Mac/Linux: `python3 combine_je.py` (or
+`python3 combine_je.py file1.csv file2.csv --out upload.csv`, `--dry-run` to check only).
+
 #### RESET JOURNAL NUMBER.bat
 
 If the journal number sequence needs to start fresh (you skipped days, or the count got out

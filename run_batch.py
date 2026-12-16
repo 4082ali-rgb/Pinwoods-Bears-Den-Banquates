@@ -38,6 +38,7 @@ import re
 import sys
 from pathlib import Path
 
+import combine_je
 import silverware_je as sw
 
 ROOT = Path(__file__).resolve().parent
@@ -144,6 +145,7 @@ def main():
 
     journal_no = load_next_number()
     built = 0
+    built_paths = []
     for date, report, key, profile, d in parsed:
         try:
             lines = sw.build_lines(d, profile, journal_no)
@@ -183,10 +185,36 @@ def main():
         journal_no = bump(journal_no)
         save_next_number(journal_no)  # save after every entry, not just at the end
         built += 1
+        built_paths.append(out_path)
 
     print("=" * 70)
     print(f"{built} of {len(reports)} report(s) built into CSVs in 'output'.")
     print(f"Next journal number: {journal_no}")
+
+    if len(built_paths) >= 2:
+        write_combined_upload(built_paths)
+
+
+def write_combined_upload(paths):
+    """One extra file with every entry built this run, so QuickBooks gets a single
+    upload instead of one per day. The per-day CSVs stay where they are."""
+    print()
+    try:
+        rows, summary = combine_je.combine(paths)
+        out_path = OUTPUT / "Combined" / combine_je.default_name(summary)
+        if out_path.exists():
+            print(f"NOTE: {out_path.relative_to(OUTPUT)} already exists - combined file not "
+                  f"rewritten. The per-day CSVs are fine; use COMBINE JE.bat if you need it.")
+            return
+        combine_je.write_combined(rows, out_path)
+    except combine_je.CombineError as e:
+        print(f"NOTE: couldn't make the combined upload file ({e}). "
+              f"The per-day CSVs above are fine to import one at a time.")
+        return
+    print(f"ONE-UPLOAD FILE: output/{out_path.relative_to(OUTPUT).as_posix()} "
+          f"({len(summary)} journals, {summary[0]['journal']} to {summary[-1]['journal']})")
+    print("Import just this file in QuickBooks instead of the per-day CSVs - "
+          "choose dd-mm-yyyy for the date.")
 
 
 if __name__ == "__main__":
