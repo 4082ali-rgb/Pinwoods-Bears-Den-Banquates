@@ -16,6 +16,7 @@ def make_repo(tmp_path):
     repo.mkdir()
     shutil.copy(ROOT / "run_batch.py", repo / "run_batch.py")
     shutil.copy(ROOT / "silverware_je.py", repo / "silverware_je.py")
+    shutil.copy(ROOT / "combine_je.py", repo / "combine_je.py")
     (repo / "inbox").mkdir()
     (repo / "output").mkdir()
     return repo
@@ -94,3 +95,17 @@ def test_empty_inbox_no_error(tmp_path):
     r = run(repo)
     assert r.returncode == 0
     assert "Nothing to do" in r.stdout
+
+
+def test_batch_also_writes_one_combined_upload(tmp_path):
+    repo = make_repo(tmp_path)
+    shutil.copy(S / "Pinewoods_2026-08-31.txt", repo / "inbox" / "a.txt")
+    shutil.copy(S / "BearsDen_2026-08-28.txt", repo / "inbox" / "b.txt")
+    shutil.copy(S / "Banquets_2026-08-15.txt", repo / "inbox" / "c.txt")
+    r = run(repo, stdin_text="JJ7000\n")
+    assert r.returncode == 0, r.stdout + r.stderr
+    combined = repo / "output" / "Combined" / "Combined_JJ7000-JJ7002.csv"
+    assert combined.exists(), r.stdout
+    per_day = [c for c in (repo / "output").glob("*/*/*.csv")]
+    n_lines = sum(len(list(csv.DictReader(open(c, newline="")))) for c in per_day)
+    assert len(list(csv.DictReader(open(combined, newline="")))) == n_lines

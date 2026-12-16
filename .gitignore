@@ -10,3 +10,7 @@ journal_state.json
 inbox/*.pdf
 output/*.csv
 output/*.pdf
+
+# combine_je.py: drop folder and results are local only
+to_combine/*.csv
+combined/
